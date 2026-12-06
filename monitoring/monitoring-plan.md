@@ -50,8 +50,9 @@ about service availability and disk usage.
 ## Project Status
 
 - Planning: Completed
-- Implementation: Pending
-- Testing: Pending
-- Scheduled execution: Pending
+- Implementation: Completed
+- Testing: Completed
+- Scheduled execution: Completed and verified
+- Alerting: Pending
 
 Author: Rim Muallem

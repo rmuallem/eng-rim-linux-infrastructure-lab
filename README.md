@@ -42,12 +42,14 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 - [x] Simulated service outage and recovery
 - [x] HTTP connectivity testing
 
+- [x] Bash monitoring scripts
+- [x] Disk usage monitoring
+- [x] Automated health checks
+- [x] Scheduled monitoring with Cron
+
 ### Planned
 
-- [ ] Bash monitoring scripts
-- [ ] Disk usage monitoring
-- [ ] Automated health checks
-- [ ] Scheduled monitoring
+- [ ] Automated alerting
 - [ ] Backup and recovery
 - [ ] Linux security hardening
 - [ ] AI-assisted IT operations
@@ -65,7 +67,7 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 
 ## Technologies
 
-Linux | Ubuntu | Hyper-V | TCP/IP | SSH | Netplan | Nginx | systemd | Git | GitHub
+Linux | Ubuntu | Hyper-V | TCP/IP | SSH | Netplan | Nginx | systemd | Git | GitHub | Bash | Cron
 
 ## Project Status
 
