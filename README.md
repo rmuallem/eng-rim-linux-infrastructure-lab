@@ -47,10 +47,12 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 - [x] Scheduled monitoring with Cron
 - [x] Automated alerting
 - [x] Backup and recovery
+- [x] Basic Linux security hardening (SSH and UFW)
 
 ### Planned
 
-- [ ] Linux security hardening
+
+- [ ] Advanced Linux security hardening
 - [ ] AI-assisted IT operations
 
 ## Troubleshooting Methodology
