@@ -46,10 +46,10 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 - [x] Automated health checks
 - [x] Scheduled monitoring with Cron
 - [x] Automated alerting
+- [x] Backup and recovery
 
 ### Planned
 
-- [ ] Backup and recovery
 - [ ] Linux security hardening
 - [ ] AI-assisted IT operations
 
@@ -63,6 +63,7 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 6. Restore the service.
 7. Verify functionality.
 8. Document the results.
+
 
 ## Technologies
 
