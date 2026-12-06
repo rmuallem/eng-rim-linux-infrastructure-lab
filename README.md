@@ -41,15 +41,14 @@ The goal is to build, operate, troubleshoot, and gradually automate a Linux serv
 - [x] Log analysis and live monitoring
 - [x] Simulated service outage and recovery
 - [x] HTTP connectivity testing
-
 - [x] Bash monitoring scripts
 - [x] Disk usage monitoring
 - [x] Automated health checks
 - [x] Scheduled monitoring with Cron
+- [x] Automated alerting
 
 ### Planned
 
-- [ ] Automated alerting
 - [ ] Backup and recovery
 - [ ] Linux security hardening
 - [ ] AI-assisted IT operations
